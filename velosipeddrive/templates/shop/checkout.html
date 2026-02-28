@@ -1,0 +1,75 @@
+{% extends "shop/base.html" %}
+
+{% block title %}Оформление заказа{% endblock %}
+
+{% block content %}
+<div class="row justify-content-center">
+    <div class="col-md-8">
+        <h2 class="mb-4">Оформление заказа</h2>
+        
+        <div class="card mb-4">
+            <div class="card-header">
+                <h5>Товары в заказе</h5>
+            </div>
+            <div class="card-body">
+                {% for item in cart.items.all %}
+                <div class="row mb-3">
+                    <div class="col-md-8">
+                        <p>{{ item.product.name }}</p>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <p>{{ item.quantity }} × {{ item.product.final_price }}₽ = <strong>{{ item.get_total }}₽</strong></p>
+                    </div>
+                </div>
+                {% endfor %}
+                
+                <hr>
+                <div class="row">
+                    <div class="col-md-8 text-end">
+                        <h4>Итого:</h4>
+                    </div>
+                    <div class="col-md-4 text-end">
+                        <h4><strong>{{ total }}₽</strong></h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <form method="post">
+            {% csrf_token %}
+            
+            <div class="card">
+                <div class="card-header">
+                    <h5>Данные доставки</h5>
+                </div>
+                <div class="card-body">
+                    <div class="mb-3">
+                        <label class="form-label">Имя</label>
+                        <input type="text" name="name" class="form-control" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Email</label>
+                        <input type="email" name="email" class="form-control" value="{{ user.email }}" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Телефон</label>
+                        <input type="tel" name="phone" class="form-control" required>
+                    </div>
+                    
+                    <div class="mb-3">
+                        <label class="form-label">Адрес</label>
+                        <textarea name="address" class="form-control" rows="3" required></textarea>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-4">
+                <button type="submit" class="btn btn-primary btn-lg w-100">Подтвердить заказ</button>
+                <a href="{% url 'cart' %}" class="btn btn-secondary btn-lg w-100 mt-2">Вернуться в корзину</a>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

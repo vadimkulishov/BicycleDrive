@@ -1,0 +1,55 @@
+{% extends "shop/base.html" %}
+
+{% block title %}Корзина{% endblock %}
+
+{% block content %}
+<h2 class="mb-4">Ваша корзина</h2>
+
+{% if cart.items.all %}
+<div class="row">
+    <div class="col-md-8">
+        <div class="table-responsive">
+            <table class="table">
+                <thead>
+                    <tr>
+                        <th>Товар</th>
+                        <th>Количество</th>
+                        <th>Цена</th>
+                        <th>Всего</th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    {% for item in cart.items.all %}
+                    <tr>
+                        <td>{{ item.product.name }}</td>
+                        <td>{{ item.quantity }}</td>
+                        <td>{{ item.product.final_price }}₽</td>
+                        <td><strong>{{ item.get_total }}₽</strong></td>
+                        <td>
+                            <a href="{% url 'remove_from_cart' item.id %}" class="btn btn-sm btn-danger">Удалить</a>
+                        </td>
+                    </tr>
+                    {% endfor %}
+                </tbody>
+            </table>
+        </div>
+    </div>
+    
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Итого</h5>
+                <h3 class="mb-4">{{ total }}₽</h3>
+                <a href="{% url 'checkout' %}" class="btn btn-primary w-100 mb-2">Оформить заказ</a>
+                <a href="{% url 'products' %}" class="btn btn-secondary w-100">Продолжить покупки</a>
+            </div>
+        </div>
+    </div>
+</div>
+{% else %}
+<div class="alert alert-info">
+    Корзина пуста. <a href="{% url 'products' %}">Перейди к товарам</a>
+</div>
+{% endif %}
+{% endblock %}

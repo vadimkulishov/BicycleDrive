@@ -1,0 +1,2396 @@
+[
+{
+  "model": "auth.permission",
+  "pk": 1,
+  "fields": {
+    "name": "Can add log entry",
+    "content_type": 1,
+    "codename": "add_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 2,
+  "fields": {
+    "name": "Can change log entry",
+    "content_type": 1,
+    "codename": "change_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 3,
+  "fields": {
+    "name": "Can delete log entry",
+    "content_type": 1,
+    "codename": "delete_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 4,
+  "fields": {
+    "name": "Can view log entry",
+    "content_type": 1,
+    "codename": "view_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 5,
+  "fields": {
+    "name": "Can add permission",
+    "content_type": 3,
+    "codename": "add_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 6,
+  "fields": {
+    "name": "Can change permission",
+    "content_type": 3,
+    "codename": "change_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 7,
+  "fields": {
+    "name": "Can delete permission",
+    "content_type": 3,
+    "codename": "delete_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 8,
+  "fields": {
+    "name": "Can view permission",
+    "content_type": 3,
+    "codename": "view_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 9,
+  "fields": {
+    "name": "Can add group",
+    "content_type": 2,
+    "codename": "add_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 10,
+  "fields": {
+    "name": "Can change group",
+    "content_type": 2,
+    "codename": "change_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 11,
+  "fields": {
+    "name": "Can delete group",
+    "content_type": 2,
+    "codename": "delete_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 12,
+  "fields": {
+    "name": "Can view group",
+    "content_type": 2,
+    "codename": "view_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 13,
+  "fields": {
+    "name": "Can add user",
+    "content_type": 4,
+    "codename": "add_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 14,
+  "fields": {
+    "name": "Can change user",
+    "content_type": 4,
+    "codename": "change_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 15,
+  "fields": {
+    "name": "Can delete user",
+    "content_type": 4,
+    "codename": "delete_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 16,
+  "fields": {
+    "name": "Can view user",
+    "content_type": 4,
+    "codename": "view_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 17,
+  "fields": {
+    "name": "Can add content type",
+    "content_type": 5,
+    "codename": "add_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 18,
+  "fields": {
+    "name": "Can change content type",
+    "content_type": 5,
+    "codename": "change_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 19,
+  "fields": {
+    "name": "Can delete content type",
+    "content_type": 5,
+    "codename": "delete_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 20,
+  "fields": {
+    "name": "Can view content type",
+    "content_type": 5,
+    "codename": "view_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 21,
+  "fields": {
+    "name": "Can add session",
+    "content_type": 6,
+    "codename": "add_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 22,
+  "fields": {
+    "name": "Can change session",
+    "content_type": 6,
+    "codename": "change_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 23,
+  "fields": {
+    "name": "Can delete session",
+    "content_type": 6,
+    "codename": "delete_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 24,
+  "fields": {
+    "name": "Can view session",
+    "content_type": 6,
+    "codename": "view_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 25,
+  "fields": {
+    "name": "Can add Статус заказа",
+    "content_type": 10,
+    "codename": "add_orderstatus"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 26,
+  "fields": {
+    "name": "Can change Статус заказа",
+    "content_type": 10,
+    "codename": "change_orderstatus"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 27,
+  "fields": {
+    "name": "Can delete Статус заказа",
+    "content_type": 10,
+    "codename": "delete_orderstatus"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 28,
+  "fields": {
+    "name": "Can view Статус заказа",
+    "content_type": 10,
+    "codename": "view_orderstatus"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 29,
+  "fields": {
+    "name": "Can add Пункт выдачи",
+    "content_type": 11,
+    "codename": "add_pickuppoint"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 30,
+  "fields": {
+    "name": "Can change Пункт выдачи",
+    "content_type": 11,
+    "codename": "change_pickuppoint"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 31,
+  "fields": {
+    "name": "Can delete Пункт выдачи",
+    "content_type": 11,
+    "codename": "delete_pickuppoint"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 32,
+  "fields": {
+    "name": "Can view Пункт выдачи",
+    "content_type": 11,
+    "codename": "view_pickuppoint"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 33,
+  "fields": {
+    "name": "Can add Единица измерения",
+    "content_type": 15,
+    "codename": "add_unitofmeasure"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 34,
+  "fields": {
+    "name": "Can change Единица измерения",
+    "content_type": 15,
+    "codename": "change_unitofmeasure"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 35,
+  "fields": {
+    "name": "Can delete Единица измерения",
+    "content_type": 15,
+    "codename": "delete_unitofmeasure"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 36,
+  "fields": {
+    "name": "Can view Единица измерения",
+    "content_type": 15,
+    "codename": "view_unitofmeasure"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 37,
+  "fields": {
+    "name": "Can add Категория товара",
+    "content_type": 7,
+    "codename": "add_category"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 38,
+  "fields": {
+    "name": "Can change Категория товара",
+    "content_type": 7,
+    "codename": "change_category"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 39,
+  "fields": {
+    "name": "Can delete Категория товара",
+    "content_type": 7,
+    "codename": "delete_category"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 40,
+  "fields": {
+    "name": "Can view Категория товара",
+    "content_type": 7,
+    "codename": "view_category"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 41,
+  "fields": {
+    "name": "Can add Заказ",
+    "content_type": 8,
+    "codename": "add_order"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 42,
+  "fields": {
+    "name": "Can change Заказ",
+    "content_type": 8,
+    "codename": "change_order"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 43,
+  "fields": {
+    "name": "Can delete Заказ",
+    "content_type": 8,
+    "codename": "delete_order"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 44,
+  "fields": {
+    "name": "Can view Заказ",
+    "content_type": 8,
+    "codename": "view_order"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 45,
+  "fields": {
+    "name": "Can add Производитель",
+    "content_type": 12,
+    "codename": "add_producer"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 46,
+  "fields": {
+    "name": "Can change Производитель",
+    "content_type": 12,
+    "codename": "change_producer"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 47,
+  "fields": {
+    "name": "Can delete Производитель",
+    "content_type": 12,
+    "codename": "delete_producer"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 48,
+  "fields": {
+    "name": "Can view Производитель",
+    "content_type": 12,
+    "codename": "view_producer"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 49,
+  "fields": {
+    "name": "Can add Товар",
+    "content_type": 13,
+    "codename": "add_product"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 50,
+  "fields": {
+    "name": "Can change Товар",
+    "content_type": 13,
+    "codename": "change_product"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 51,
+  "fields": {
+    "name": "Can delete Товар",
+    "content_type": 13,
+    "codename": "delete_product"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 52,
+  "fields": {
+    "name": "Can view Товар",
+    "content_type": 13,
+    "codename": "view_product"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 53,
+  "fields": {
+    "name": "Can add Элемент заказа",
+    "content_type": 9,
+    "codename": "add_orderitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 54,
+  "fields": {
+    "name": "Can change Элемент заказа",
+    "content_type": 9,
+    "codename": "change_orderitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 55,
+  "fields": {
+    "name": "Can delete Элемент заказа",
+    "content_type": 9,
+    "codename": "delete_orderitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 56,
+  "fields": {
+    "name": "Can view Элемент заказа",
+    "content_type": 9,
+    "codename": "view_orderitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 57,
+  "fields": {
+    "name": "Can add Поставщик",
+    "content_type": 14,
+    "codename": "add_supplier"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 58,
+  "fields": {
+    "name": "Can change Поставщик",
+    "content_type": 14,
+    "codename": "change_supplier"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 59,
+  "fields": {
+    "name": "Can delete Поставщик",
+    "content_type": 14,
+    "codename": "delete_supplier"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 60,
+  "fields": {
+    "name": "Can view Поставщик",
+    "content_type": 14,
+    "codename": "view_supplier"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 61,
+  "fields": {
+    "name": "Can add Роль пользователя",
+    "content_type": 16,
+    "codename": "add_userrole"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 62,
+  "fields": {
+    "name": "Can change Роль пользователя",
+    "content_type": 16,
+    "codename": "change_userrole"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 63,
+  "fields": {
+    "name": "Can delete Роль пользователя",
+    "content_type": 16,
+    "codename": "delete_userrole"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 64,
+  "fields": {
+    "name": "Can view Роль пользователя",
+    "content_type": 16,
+    "codename": "view_userrole"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 65,
+  "fields": {
+    "name": "Can add Товар в корзине",
+    "content_type": 18,
+    "codename": "add_cartitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 66,
+  "fields": {
+    "name": "Can change Товар в корзине",
+    "content_type": 18,
+    "codename": "change_cartitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 67,
+  "fields": {
+    "name": "Can delete Товар в корзине",
+    "content_type": 18,
+    "codename": "delete_cartitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 68,
+  "fields": {
+    "name": "Can view Товар в корзине",
+    "content_type": 18,
+    "codename": "view_cartitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 69,
+  "fields": {
+    "name": "Can add Корзина",
+    "content_type": 17,
+    "codename": "add_cart"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 70,
+  "fields": {
+    "name": "Can change Корзина",
+    "content_type": 17,
+    "codename": "change_cart"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 71,
+  "fields": {
+    "name": "Can delete Корзина",
+    "content_type": 17,
+    "codename": "delete_cart"
+  }
+},
+{
+  "model": "auth.permission",
+  "pk": 72,
+  "fields": {
+    "name": "Can view Корзина",
+    "content_type": 17,
+    "codename": "view_cart"
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "!j1lY7R8qrwKfHqN0CVWZpupGO35f62TNYA8AeJ9I",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@velosipeddrive.ru",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-02-20T06:34:35.731Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$enYp5SwI9LqjitmnEJVdU5$ctUfOfxWWkpDE+RqpermzpsmusSMb1nsxY99g+7x21s=",
+    "last_login": "2026-02-20T07:53:34.027Z",
+    "is_superuser": true,
+    "username": "94d5ous@gmail.com",
+    "first_name": "Весения",
+    "last_name": "Никифорова",
+    "email": "94d5ous@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:03:22.109Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$uwZZ6pcGRDapGDEgbDWBOE$tHRMUKSxagls40T1TWZcvzC1vUkrGu6uU7NB3/FXE5U=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "uth4iz@mail.com",
+    "first_name": "Руслан",
+    "last_name": "Сазонов",
+    "email": "uth4iz@mail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:03:22.412Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 4,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$SvYi9VvWl7mm0kMFnJptcu$bPLDvO324szrBuwwcf11FR2Pk3FQQuWsXS+lHPGkEWk=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "5d4zbu@tutanota.com",
+    "first_name": "Серафим",
+    "last_name": "Одинцов",
+    "email": "5d4zbu@tutanota.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:03:22.707Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 5,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$S23v8hyuzSLbgl8VLLd3fQ$FyV3vbXgEA1n04aLPzdwUcVC2olETvwPDF0ifvKPrPE=",
+    "last_login": "2026-02-20T07:48:14.823Z",
+    "is_superuser": false,
+    "username": "ptec8ym@yahoo.com",
+    "first_name": "Елена",
+    "last_name": "Ситдикова",
+    "email": "ptec8ym@yahoo.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:03:22.999Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 6,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$zOBo01ARm3KZm5NdQLyCe6$CVwCYEcWBqEDmd6KWe48kaU7YthDt0AA0u517W+XRcM=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "1qz4kw@mail.com",
+    "first_name": "Петр",
+    "last_name": "Ворсин",
+    "email": "1qz4kw@mail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:03:23.291Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 7,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$G3agnxJQKQMXq7lteGlUXH$KdAnbjA6Z2nfgrsDkXsgtv9831/frzjKOKcUvybutSY=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "4np6se@mail.com",
+    "first_name": "Елена",
+    "last_name": "Старикова",
+    "email": "4np6se@mail.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:03:23.583Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 8,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$7fl9XSCCI8d4nWadpOfuk2$JODJ/Y5SOun5cOf9Xi2o9ikrH8r30jwzuZHHdA0ZMvk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "yzls62@outlook.com",
+    "first_name": "Анна",
+    "last_name": "Никифорова",
+    "email": "yzls62@outlook.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:03:23.877Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 9,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$am3qZReYYQICp6jQe61xts$4cnGwc+SM3b9tkqTMDRN/mfHYTKVhHTNjyEjlsrNk58=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "1diph5e@tutanota.com",
+    "first_name": "Евгения",
+    "last_name": "Стелина",
+    "email": "1diph5e@tutanota.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:03:24.170Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 10,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$53Vqfa0cNtNsBn0ujb4bM7$QUZE4CiFQNmIZNJX2ZTfl0tJH3CwUgHmLcKEHLyrCYk=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "tjde7c@yahoo.com",
+    "first_name": "Анна",
+    "last_name": "Михайлюк",
+    "email": "tjde7c@yahoo.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:03:24.462Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 11,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$0LKBDJXzHywy6siKCSp6XM$j/uTO5R14KrhwjVwRLQdoXlqcUYzYFPgx8ZeOQ4TiSY=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "wpmrc3do@tutanota.com",
+    "first_name": "Михаил",
+    "last_name": "Степанов",
+    "email": "wpmrc3do@tutanota.com",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:03:24.753Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 12,
+  "fields": {
+    "password": "pbkdf2_sha256$1200000$ji52mdJuZxMFCiB1QU4u1x$pts3wn3/AAKeheU58/HSSeT7Lu1aqOlmt9wcGnyFe00=",
+    "last_login": "2026-02-20T07:54:07.907Z",
+    "is_superuser": true,
+    "username": "vadimkulishov",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-02-20T07:18:04.202Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 1,
+  "fields": {
+    "app_label": "admin",
+    "model": "logentry"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 2,
+  "fields": {
+    "app_label": "auth",
+    "model": "group"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 3,
+  "fields": {
+    "app_label": "auth",
+    "model": "permission"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 4,
+  "fields": {
+    "app_label": "auth",
+    "model": "user"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 5,
+  "fields": {
+    "app_label": "contenttypes",
+    "model": "contenttype"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 6,
+  "fields": {
+    "app_label": "sessions",
+    "model": "session"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 7,
+  "fields": {
+    "app_label": "shop",
+    "model": "category"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 8,
+  "fields": {
+    "app_label": "shop",
+    "model": "order"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 9,
+  "fields": {
+    "app_label": "shop",
+    "model": "orderitem"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 10,
+  "fields": {
+    "app_label": "shop",
+    "model": "orderstatus"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 11,
+  "fields": {
+    "app_label": "shop",
+    "model": "pickuppoint"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 12,
+  "fields": {
+    "app_label": "shop",
+    "model": "producer"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 13,
+  "fields": {
+    "app_label": "shop",
+    "model": "product"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 14,
+  "fields": {
+    "app_label": "shop",
+    "model": "supplier"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 15,
+  "fields": {
+    "app_label": "shop",
+    "model": "unitofmeasure"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 16,
+  "fields": {
+    "app_label": "shop",
+    "model": "userrole"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 17,
+  "fields": {
+    "app_label": "shop",
+    "model": "cart"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "pk": 18,
+  "fields": {
+    "app_label": "shop",
+    "model": "cartitem"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "so71ziryceyjafqrmu48vlhpgw666uzc",
+  "fields": {
+    "session_data": ".eJxVjEEOwiAQRe_C2hCcQgGX7nsGMsCMVA0kpV0Z765NutDtf-_9lwi4rSVsnZYwZ3ERIE6_W8T0oLqDfMd6azK1ui5zlLsiD9rl1DI9r4f7d1Cwl2_t9QgKjI9kDQ-oNXvLZ9bRMoAB8janaPzoULExCoeYLZNDZibvNIr3B9bZOFY:1vtKzB:FpGrhQe_TZijK5yEGaIEf1w95Aw_Bb5p-nbcJXtsiEY",
+    "expire_date": "2026-03-06T07:31:37.222Z"
+  }
+},
+{
+  "model": "shop.userrole",
+  "pk": 1,
+  "fields": {
+    "user": 2,
+    "role": "admin",
+    "created_at": "2026-02-20T07:03:22.411Z",
+    "updated_at": "2026-02-20T07:03:22.411Z"
+  }
+},
+{
+  "model": "shop.userrole",
+  "pk": 2,
+  "fields": {
+    "user": 3,
+    "role": "admin",
+    "created_at": "2026-02-20T07:03:22.706Z",
+    "updated_at": "2026-02-20T07:03:22.706Z"
+  }
+},
+{
+  "model": "shop.userrole",
+  "pk": 3,
+  "fields": {
+    "user": 4,
+    "role": "admin",
+    "created_at": "2026-02-20T07:03:22.998Z",
+    "updated_at": "2026-02-20T07:03:22.998Z"
+  }
+},
+{
+  "model": "shop.userrole",
+  "pk": 4,
+  "fields": {
+    "user": 5,
+    "role": "manager",
+    "created_at": "2026-02-20T07:03:23.290Z",
+    "updated_at": "2026-02-20T07:03:23.290Z"
+  }
+},
+{
+  "model": "shop.userrole",
+  "pk": 5,
+  "fields": {
+    "user": 6,
+    "role": "manager",
+    "created_at": "2026-02-20T07:03:23.582Z",
+    "updated_at": "2026-02-20T07:03:23.582Z"
+  }
+},
+{
+  "model": "shop.userrole",
+  "pk": 6,
+  "fields": {
+    "user": 7,
+    "role": "manager",
+    "created_at": "2026-02-20T07:03:23.875Z",
+    "updated_at": "2026-02-20T07:03:23.875Z"
+  }
+},
+{
+  "model": "shop.userrole",
+  "pk": 7,
+  "fields": {
+    "user": 8,
+    "role": "client",
+    "created_at": "2026-02-20T07:03:24.169Z",
+    "updated_at": "2026-02-20T07:03:24.169Z"
+  }
+},
+{
+  "model": "shop.userrole",
+  "pk": 8,
+  "fields": {
+    "user": 9,
+    "role": "client",
+    "created_at": "2026-02-20T07:03:24.461Z",
+    "updated_at": "2026-02-20T07:03:24.461Z"
+  }
+},
+{
+  "model": "shop.userrole",
+  "pk": 9,
+  "fields": {
+    "user": 10,
+    "role": "client",
+    "created_at": "2026-02-20T07:03:24.752Z",
+    "updated_at": "2026-02-20T07:03:24.752Z"
+  }
+},
+{
+  "model": "shop.userrole",
+  "pk": 10,
+  "fields": {
+    "user": 11,
+    "role": "client",
+    "created_at": "2026-02-20T07:03:25.045Z",
+    "updated_at": "2026-02-20T07:03:25.045Z"
+  }
+},
+{
+  "model": "shop.category",
+  "pk": 1,
+  "fields": {
+    "name": "Велосипед взрослый горный",
+    "description": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.066Z",
+    "updated_at": "2026-02-20T07:03:22.066Z"
+  }
+},
+{
+  "model": "shop.category",
+  "pk": 2,
+  "fields": {
+    "name": "Велосипед городской подростковый",
+    "description": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.067Z",
+    "updated_at": "2026-02-20T07:03:22.067Z"
+  }
+},
+{
+  "model": "shop.category",
+  "pk": 3,
+  "fields": {
+    "name": "Велосипед городской взрослый",
+    "description": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.068Z",
+    "updated_at": "2026-02-20T07:03:22.068Z"
+  }
+},
+{
+  "model": "shop.category",
+  "pk": 4,
+  "fields": {
+    "name": "Велосипед детский горный",
+    "description": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.068Z",
+    "updated_at": "2026-02-20T07:03:22.068Z"
+  }
+},
+{
+  "model": "shop.category",
+  "pk": 5,
+  "fields": {
+    "name": "Велосипед детский городской",
+    "description": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.069Z",
+    "updated_at": "2026-02-20T07:03:22.069Z"
+  }
+},
+{
+  "model": "shop.producer",
+  "pk": 1,
+  "fields": {
+    "name": "Slash",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.070Z",
+    "updated_at": "2026-02-20T07:03:22.070Z"
+  }
+},
+{
+  "model": "shop.producer",
+  "pk": 2,
+  "fields": {
+    "name": "Shimano",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.071Z",
+    "updated_at": "2026-02-20T07:03:22.071Z"
+  }
+},
+{
+  "model": "shop.producer",
+  "pk": 3,
+  "fields": {
+    "name": "Skill bike",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.071Z",
+    "updated_at": "2026-02-20T07:03:22.071Z"
+  }
+},
+{
+  "model": "shop.producer",
+  "pk": 4,
+  "fields": {
+    "name": "NEXT",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.072Z",
+    "updated_at": "2026-02-20T07:03:22.072Z"
+  }
+},
+{
+  "model": "shop.producer",
+  "pk": 5,
+  "fields": {
+    "name": "Aero",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.073Z",
+    "updated_at": "2026-02-20T07:03:22.073Z"
+  }
+},
+{
+  "model": "shop.producer",
+  "pk": 6,
+  "fields": {
+    "name": "Fizard",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.073Z",
+    "updated_at": "2026-02-20T07:03:22.073Z"
+  }
+},
+{
+  "model": "shop.producer",
+  "pk": 7,
+  "fields": {
+    "name": "kari",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.074Z",
+    "updated_at": "2026-02-20T07:03:22.074Z"
+  }
+},
+{
+  "model": "shop.supplier",
+  "pk": 1,
+  "fields": {
+    "name": "ВелоСтрана",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.075Z",
+    "updated_at": "2026-02-20T07:03:22.075Z"
+  }
+},
+{
+  "model": "shop.supplier",
+  "pk": 2,
+  "fields": {
+    "name": "ЯндексМаркет",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.076Z",
+    "updated_at": "2026-02-20T07:03:22.076Z"
+  }
+},
+{
+  "model": "shop.supplier",
+  "pk": 3,
+  "fields": {
+    "name": "Скилс",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.076Z",
+    "updated_at": "2026-02-20T07:03:22.076Z"
+  }
+},
+{
+  "model": "shop.supplier",
+  "pk": 4,
+  "fields": {
+    "name": "ПерспективаГрупп",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.077Z",
+    "updated_at": "2026-02-20T07:03:22.077Z"
+  }
+},
+{
+  "model": "shop.supplier",
+  "pk": 5,
+  "fields": {
+    "name": "kari",
+    "country": "Россия",
+    "phone": "",
+    "email": "",
+    "address": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.077Z",
+    "updated_at": "2026-02-20T07:03:22.077Z"
+  }
+},
+{
+  "model": "shop.unitofmeasure",
+  "pk": 1,
+  "fields": {
+    "name": "шт.",
+    "abbreviation": "шт."
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 1,
+  "fields": {
+    "name": "Велосипед взрослый горный Slash Stream 27.5 колеса (2025) 17\" Черный (162-172 см)",
+    "category": 1,
+    "producer": 1,
+    "supplier": 1,
+    "unit_of_measure": 1,
+    "description": "Горный велосипед Slash Stream 27.5 (2025) – легкий и надежный компаньон для поездок по пересеченной местности. Мощные шатуны интенсивно передают усилия мышц на вал каретки.",
+    "price": "19775.00",
+    "discount_percent": "30.00",
+    "quantity_in_stock": 15,
+    "image": "products/1.jpg",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.084Z",
+    "updated_at": "2026-02-20T07:03:22.084Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 2,
+  "fields": {
+    "name": "Велосипед взрослый горный Slash Stream 27.5 колеса (2025) 19\" Синий (172-182 см)",
+    "category": 1,
+    "producer": 1,
+    "supplier": 1,
+    "unit_of_measure": 1,
+    "description": "В комплектацию включены дисковые механические тормоза RPT DSC-310. Особый упор разработчики рамы данной модели сделали на увеличение прочности мест наибольшей нагрузки.",
+    "price": "19791.00",
+    "discount_percent": "30.00",
+    "quantity_in_stock": 9,
+    "image": "products/2.jpg",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.087Z",
+    "updated_at": "2026-02-20T07:03:22.087Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 3,
+  "fields": {
+    "name": "Велосипед городской подростковый серый",
+    "category": 2,
+    "producer": 2,
+    "supplier": 2,
+    "unit_of_measure": 1,
+    "description": "Городской подростковый велосипед - идеальный выбор для активного образа жизни!\nОткройте для себя комфорт и свободу передвижения с нашим стильным городским велосипедом.",
+    "price": "9919.00",
+    "discount_percent": "5.00",
+    "quantity_in_stock": 12,
+    "image": "products/3.jpg",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.088Z",
+    "updated_at": "2026-02-20T07:03:22.088Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 4,
+  "fields": {
+    "name": "Велосипед Skill Bike 3051, городской, 21 скорость, сталь, 29\" колеса, черно-красный",
+    "category": 3,
+    "producer": 3,
+    "supplier": 3,
+    "unit_of_measure": 1,
+    "description": "SKILL BIKE модель 3051 - горный велосипед на спицах, обеспечивающий уверенную и комфортную езду как по городским улицам, так и по горной местности.",
+    "price": "16442.00",
+    "discount_percent": "15.00",
+    "quantity_in_stock": 15,
+    "image": "products/4.jpg",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.090Z",
+    "updated_at": "2026-02-20T07:03:22.090Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 5,
+  "fields": {
+    "name": "Велосипед Skillbike 3052, горный, складной, рама 17 дюймов, колеса 26 дюймов, 21 скорость",
+    "category": 1,
+    "producer": 3,
+    "supplier": 3,
+    "unit_of_measure": 1,
+    "description": "SKILL BIKE модель 3052 - велосипед складной, предназначен для тех, кто ценит комфорт, стиль и максимальную мобильность. Горный велосипед легко помещается в багажник и идеально подходит для активных поездок в городской суете.",
+    "price": "17985.00",
+    "discount_percent": "18.00",
+    "quantity_in_stock": 50,
+    "image": "products/5.jpg",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.092Z",
+    "updated_at": "2026-02-20T07:03:22.092Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 6,
+  "fields": {
+    "name": "Велосипед Skill Bike 3053, горный, двухподвесный, рама 17 дюймов, колеса 26 дюймов, 21 скорость",
+    "category": 1,
+    "producer": 3,
+    "supplier": 3,
+    "unit_of_measure": 1,
+    "description": "SKILL BIKE модель 3053 - горный велосипед на литых дисках, имеет амортизаторы как на переднем, так и на заднем колесе.",
+    "price": "17621.00",
+    "discount_percent": "20.00",
+    "quantity_in_stock": 0,
+    "image": "products/6.jpg",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.093Z",
+    "updated_at": "2026-02-20T07:03:22.093Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 7,
+  "fields": {
+    "name": "Велосипед MILANO M300, горный, для взрослых, 26\", 7 скоростей",
+    "category": 1,
+    "producer": 4,
+    "supplier": 4,
+    "unit_of_measure": 1,
+    "description": "Горный велосипед MILANO M300 с диаметром колес 26 дюйма подойдет для подростков и взрослых, без усилий позволит преодолевать любые непроходимые каменистые поверхности и зоны бездорожья.",
+    "price": "13509.00",
+    "discount_percent": "4.00",
+    "quantity_in_stock": 5,
+    "image": "products/7.jpg",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.095Z",
+    "updated_at": "2026-02-20T07:03:22.095Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 8,
+  "fields": {
+    "name": "Горный велосипед скоростной, колёса 24\", рама - 14\", черно-красный",
+    "category": 4,
+    "producer": 5,
+    "supplier": 4,
+    "unit_of_measure": 1,
+    "description": "Горный велосипед – это надежный и стильный выбор для любителей активного отдыха. Удобное седло из искусственной кожи и наличие подножки добавляют удобства во время поездок.",
+    "price": "15212.00",
+    "discount_percent": "5.00",
+    "quantity_in_stock": 4,
+    "image": "products/8.jpg",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.097Z",
+    "updated_at": "2026-02-20T07:03:22.097Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 9,
+  "fields": {
+    "name": "26\" Велосипед Fizard, 15\" алюминий, дисковые тормоза, 21 скорость, серый",
+    "category": 4,
+    "producer": 6,
+    "supplier": 4,
+    "unit_of_measure": 1,
+    "description": "Горный велосипед Fizard — надёжный универсальный маунтинбайк для города и бездорожья.",
+    "price": "15126.00",
+    "discount_percent": "25.00",
+    "quantity_in_stock": 3,
+    "image": "products/9.jpg",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.098Z",
+    "updated_at": "2026-02-20T07:03:22.098Z"
+  }
+},
+{
+  "model": "shop.product",
+  "pk": 10,
+  "fields": {
+    "name": "Велосипед двухколесный детский 14 дюймов, со светящимися колесами, черный",
+    "category": 5,
+    "producer": 7,
+    "supplier": 5,
+    "unit_of_measure": 1,
+    "description": "Велосипед двухколесный детский 14 дюймов от Kari - это надежный и безопасный транспорт для вашего ребенка.",
+    "price": "6417.00",
+    "discount_percent": "8.00",
+    "quantity_in_stock": 6,
+    "image": "",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.100Z",
+    "updated_at": "2026-02-20T07:03:22.100Z"
+  }
+},
+{
+  "model": "shop.orderstatus",
+  "pk": 1,
+  "fields": {
+    "status": "pending",
+    "description": "Ожидание обработки"
+  }
+},
+{
+  "model": "shop.orderstatus",
+  "pk": 2,
+  "fields": {
+    "status": "processing",
+    "description": "В обработке"
+  }
+},
+{
+  "model": "shop.orderstatus",
+  "pk": 3,
+  "fields": {
+    "status": "ready",
+    "description": "Готово к отправке"
+  }
+},
+{
+  "model": "shop.orderstatus",
+  "pk": 4,
+  "fields": {
+    "status": "shipped",
+    "description": "Отправлено"
+  }
+},
+{
+  "model": "shop.orderstatus",
+  "pk": 5,
+  "fields": {
+    "status": "delivered",
+    "description": "Доставлено"
+  }
+},
+{
+  "model": "shop.orderstatus",
+  "pk": 6,
+  "fields": {
+    "status": "cancelled",
+    "description": "Отменено"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 1,
+  "fields": {
+    "name": "Пункт выдачи #1",
+    "address": "125061, г. Лесной, ул. Подгорная, 8",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.035Z",
+    "updated_at": "2026-02-20T07:03:22.035Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 2,
+  "fields": {
+    "name": "Пункт выдачи #2",
+    "address": "630370, г. Лесной, ул. Шоссейная, 24",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.036Z",
+    "updated_at": "2026-02-20T07:03:22.036Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 3,
+  "fields": {
+    "name": "Пункт выдачи #3",
+    "address": "400562, г. Лесной, ул. Зеленая, 32",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.037Z",
+    "updated_at": "2026-02-20T07:03:22.037Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 4,
+  "fields": {
+    "name": "Пункт выдачи #4",
+    "address": "614510, г. Лесной, ул. Маяковского, 47",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.038Z",
+    "updated_at": "2026-02-20T07:03:22.038Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 5,
+  "fields": {
+    "name": "Пункт выдачи #5",
+    "address": "410542, г. Лесной, ул. Светлая, 46",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.038Z",
+    "updated_at": "2026-02-20T07:03:22.038Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 6,
+  "fields": {
+    "name": "Пункт выдачи #6",
+    "address": "620839, г. Лесной, ул. Цветочная, 8",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.039Z",
+    "updated_at": "2026-02-20T07:03:22.039Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 7,
+  "fields": {
+    "name": "Пункт выдачи #7",
+    "address": "443890, г. Лесной, ул. Коммунистическая, 1",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.039Z",
+    "updated_at": "2026-02-20T07:03:22.039Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 8,
+  "fields": {
+    "name": "Пункт выдачи #8",
+    "address": "603379, г. Лесной, ул. Спортивная, 46",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.040Z",
+    "updated_at": "2026-02-20T07:03:22.040Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 9,
+  "fields": {
+    "name": "Пункт выдачи #9",
+    "address": "603721, г. Лесной, ул. Гоголя, 41",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.041Z",
+    "updated_at": "2026-02-20T07:03:22.041Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 10,
+  "fields": {
+    "name": "Пункт выдачи #10",
+    "address": "410172, г. Лесной, ул. Северная, 13",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.041Z",
+    "updated_at": "2026-02-20T07:03:22.041Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 11,
+  "fields": {
+    "name": "Пункт выдачи #11",
+    "address": "614611, г. Лесной, ул. Молодежная, 50",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.042Z",
+    "updated_at": "2026-02-20T07:03:22.042Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 12,
+  "fields": {
+    "name": "Пункт выдачи #12",
+    "address": "454311, г.Лесной, ул. Новая, 19",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.043Z",
+    "updated_at": "2026-02-20T07:03:22.043Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 13,
+  "fields": {
+    "name": "Пункт выдачи #13",
+    "address": "660007, г.Лесной, ул. Октябрьская, 19",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.044Z",
+    "updated_at": "2026-02-20T07:03:22.044Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 14,
+  "fields": {
+    "name": "Пункт выдачи #14",
+    "address": "603036, г. Лесной, ул. Садовая, 4",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.044Z",
+    "updated_at": "2026-02-20T07:03:22.044Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 15,
+  "fields": {
+    "name": "Пункт выдачи #15",
+    "address": "394060, г.Лесной, ул. Фрунзе, 43",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.045Z",
+    "updated_at": "2026-02-20T07:03:22.045Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 16,
+  "fields": {
+    "name": "Пункт выдачи #16",
+    "address": "410661, г. Лесной, ул. Школьная, 50",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.045Z",
+    "updated_at": "2026-02-20T07:03:22.045Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 17,
+  "fields": {
+    "name": "Пункт выдачи #17",
+    "address": "625590, г. Лесной, ул. Коммунистическая, 20",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.046Z",
+    "updated_at": "2026-02-20T07:03:22.046Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 18,
+  "fields": {
+    "name": "Пункт выдачи #18",
+    "address": "625683, г. Лесной, ул. 8 Марта",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.047Z",
+    "updated_at": "2026-02-20T07:03:22.047Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 19,
+  "fields": {
+    "name": "Пункт выдачи #19",
+    "address": "450983, г.Лесной, ул. Комсомольская, 26",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.047Z",
+    "updated_at": "2026-02-20T07:03:22.047Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 20,
+  "fields": {
+    "name": "Пункт выдачи #20",
+    "address": "394782, г. Лесной, ул. Чехова, 3",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.048Z",
+    "updated_at": "2026-02-20T07:03:22.048Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 21,
+  "fields": {
+    "name": "Пункт выдачи #21",
+    "address": "603002, г. Лесной, ул. Дзержинского, 28",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.048Z",
+    "updated_at": "2026-02-20T07:03:22.048Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 22,
+  "fields": {
+    "name": "Пункт выдачи #22",
+    "address": "450558, г. Лесной, ул. Набережная, 30",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.049Z",
+    "updated_at": "2026-02-20T07:03:22.049Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 23,
+  "fields": {
+    "name": "Пункт выдачи #23",
+    "address": "344288, г. Лесной, ул. Чехова, 1",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.049Z",
+    "updated_at": "2026-02-20T07:03:22.049Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 24,
+  "fields": {
+    "name": "Пункт выдачи #24",
+    "address": "614164, г.Лесной,  ул. Степная, 30",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.050Z",
+    "updated_at": "2026-02-20T07:03:22.050Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 25,
+  "fields": {
+    "name": "Пункт выдачи #25",
+    "address": "394242, г. Лесной, ул. Коммунистическая, 43",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.051Z",
+    "updated_at": "2026-02-20T07:03:22.051Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 26,
+  "fields": {
+    "name": "Пункт выдачи #26",
+    "address": "660540, г. Лесной, ул. Солнечная, 25",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.051Z",
+    "updated_at": "2026-02-20T07:03:22.051Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 27,
+  "fields": {
+    "name": "Пункт выдачи #27",
+    "address": "125837, г. Лесной, ул. Шоссейная, 40",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.052Z",
+    "updated_at": "2026-02-20T07:03:22.052Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 28,
+  "fields": {
+    "name": "Пункт выдачи #28",
+    "address": "125703, г. Лесной, ул. Партизанская, 49",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.053Z",
+    "updated_at": "2026-02-20T07:03:22.053Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 29,
+  "fields": {
+    "name": "Пункт выдачи #29",
+    "address": "625283, г. Лесной, ул. Победы, 46",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.054Z",
+    "updated_at": "2026-02-20T07:03:22.054Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 30,
+  "fields": {
+    "name": "Пункт выдачи #30",
+    "address": "614753, г. Лесной, ул. Полевая, 35",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.054Z",
+    "updated_at": "2026-02-20T07:03:22.054Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 31,
+  "fields": {
+    "name": "Пункт выдачи #31",
+    "address": "426030, г. Лесной, ул. Маяковского, 44",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.055Z",
+    "updated_at": "2026-02-20T07:03:22.055Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 32,
+  "fields": {
+    "name": "Пункт выдачи #32",
+    "address": "450375, г. Лесной ул. Клубная, 44",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.056Z",
+    "updated_at": "2026-02-20T07:03:22.056Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 33,
+  "fields": {
+    "name": "Пункт выдачи #33",
+    "address": "625560, г. Лесной, ул. Некрасова, 12",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.057Z",
+    "updated_at": "2026-02-20T07:03:22.057Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 34,
+  "fields": {
+    "name": "Пункт выдачи #34",
+    "address": "630201, г. Лесной, ул. Комсомольская, 17",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.057Z",
+    "updated_at": "2026-02-20T07:03:22.057Z"
+  }
+},
+{
+  "model": "shop.pickuppoint",
+  "pk": 35,
+  "fields": {
+    "name": "Пункт выдачи #35",
+    "address": "190949, г. Лесной, ул. Мичурина, 26",
+    "phone": "+7-800-555-35-35",
+    "is_active": true,
+    "created_at": "2026-02-20T07:03:22.058Z",
+    "updated_at": "2026-02-20T07:03:22.058Z"
+  }
+},
+{
+  "model": "shop.order",
+  "pk": 1,
+  "fields": {
+    "order_number": "1",
+    "user": 11,
+    "status": 1,
+    "pickup_point": 1,
+    "order_date": "2026-02-20T07:03:25.062Z",
+    "pickup_date": "2023-04-19T21:00:00Z",
+    "total_amount": "48626.28",
+    "notes": "Клиент: Степанов Михаил Артёмович",
+    "created_at": "2026-02-20T07:03:25.063Z",
+    "updated_at": "2026-02-20T07:03:25.066Z"
+  }
+},
+{
+  "model": "shop.order",
+  "pk": 2,
+  "fields": {
+    "order_number": "2",
+    "user": 2,
+    "status": 1,
+    "pickup_point": 1,
+    "order_date": "2026-02-20T07:03:25.067Z",
+    "pickup_date": "2023-04-20T21:00:00Z",
+    "total_amount": "26944.34",
+    "notes": "Клиент: Никифорова Весения Николаевна",
+    "created_at": "2026-02-20T07:03:25.067Z",
+    "updated_at": "2026-02-20T07:03:25.070Z"
+  }
+},
+{
+  "model": "shop.order",
+  "pk": 3,
+  "fields": {
+    "order_number": "3",
+    "user": 3,
+    "status": 1,
+    "pickup_point": 1,
+    "order_date": "2026-02-20T07:03:25.072Z",
+    "pickup_date": "2023-04-21T21:00:00Z",
+    "total_amount": "280725.00",
+    "notes": "Клиент: Сазонов Руслан Германович",
+    "created_at": "2026-02-20T07:03:25.072Z",
+    "updated_at": "2026-02-20T07:03:25.074Z"
+  }
+},
+{
+  "model": "shop.order",
+  "pk": 4,
+  "fields": {
+    "order_number": "4",
+    "user": 4,
+    "status": 1,
+    "pickup_point": 1,
+    "order_date": "2026-02-20T07:03:25.076Z",
+    "pickup_date": "2023-04-22T21:00:00Z",
+    "total_amount": "129474.80",
+    "notes": "Клиент: Одинцов Серафим Артёмович",
+    "created_at": "2026-02-20T07:03:25.076Z",
+    "updated_at": "2026-02-20T07:03:25.078Z"
+  }
+},
+{
+  "model": "shop.order",
+  "pk": 5,
+  "fields": {
+    "order_number": "5",
+    "user": 11,
+    "status": 1,
+    "pickup_point": 1,
+    "order_date": "2026-02-20T07:03:25.080Z",
+    "pickup_date": "2023-04-23T21:00:00Z",
+    "total_amount": "571804.00",
+    "notes": "Клиент: Степанов Михаил Артёмович",
+    "created_at": "2026-02-20T07:03:25.080Z",
+    "updated_at": "2026-02-20T07:03:25.082Z"
+  }
+},
+{
+  "model": "shop.order",
+  "pk": 6,
+  "fields": {
+    "order_number": "6",
+    "user": 2,
+    "status": 1,
+    "pickup_point": 1,
+    "order_date": "2026-02-20T07:03:25.084Z",
+    "pickup_date": "2023-04-24T21:00:00Z",
+    "total_amount": "55392.40",
+    "notes": "Клиент: Никифорова Весения Николаевна",
+    "created_at": "2026-02-20T07:03:25.084Z",
+    "updated_at": "2026-02-20T07:03:25.086Z"
+  }
+},
+{
+  "model": "shop.order",
+  "pk": 7,
+  "fields": {
+    "order_number": "8",
+    "user": 4,
+    "status": 1,
+    "pickup_point": 1,
+    "order_date": "2026-02-20T07:03:25.088Z",
+    "pickup_date": "2023-04-26T21:00:00Z",
+    "total_amount": "15326.69",
+    "notes": "Клиент: Одинцов Серафим Артёмович",
+    "created_at": "2026-02-20T07:03:25.088Z",
+    "updated_at": "2026-02-20T07:03:25.090Z"
+  }
+},
+{
+  "model": "shop.order",
+  "pk": 8,
+  "fields": {
+    "order_number": "9",
+    "user": 11,
+    "status": 1,
+    "pickup_point": 1,
+    "order_date": "2026-02-20T07:03:25.091Z",
+    "pickup_date": "2023-04-27T21:00:00Z",
+    "total_amount": "43969.60",
+    "notes": "Клиент: Степанов Михаил Артёмович",
+    "created_at": "2026-02-20T07:03:25.091Z",
+    "updated_at": "2026-02-20T07:03:25.094Z"
+  }
+},
+{
+  "model": "shop.order",
+  "pk": 9,
+  "fields": {
+    "order_number": "10",
+    "user": 11,
+    "status": 1,
+    "pickup_point": 1,
+    "order_date": "2026-02-20T07:03:25.096Z",
+    "pickup_date": "2023-04-28T21:00:00Z",
+    "total_amount": "128979.50",
+    "notes": "Клиент: Степанов Михаил Артёмович",
+    "created_at": "2026-02-20T07:03:25.096Z",
+    "updated_at": "2026-02-20T07:03:25.098Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 1,
+  "fields": {
+    "order": 1,
+    "product": 9,
+    "quantity": 2,
+    "price_at_purchase": "15126.00",
+    "discount_at_purchase": "25.00",
+    "created_at": "2026-02-20T07:03:25.064Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 2,
+  "fields": {
+    "order": 1,
+    "product": 7,
+    "quantity": 2,
+    "price_at_purchase": "13509.00",
+    "discount_at_purchase": "4.00",
+    "created_at": "2026-02-20T07:03:25.065Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 3,
+  "fields": {
+    "order": 2,
+    "product": 7,
+    "quantity": 1,
+    "price_at_purchase": "13509.00",
+    "discount_at_purchase": "4.00",
+    "created_at": "2026-02-20T07:03:25.068Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 4,
+  "fields": {
+    "order": 2,
+    "product": 4,
+    "quantity": 1,
+    "price_at_purchase": "16442.00",
+    "discount_at_purchase": "15.00",
+    "created_at": "2026-02-20T07:03:25.069Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 5,
+  "fields": {
+    "order": 3,
+    "product": 4,
+    "quantity": 10,
+    "price_at_purchase": "16442.00",
+    "discount_at_purchase": "15.00",
+    "created_at": "2026-02-20T07:03:25.073Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 6,
+  "fields": {
+    "order": 3,
+    "product": 6,
+    "quantity": 10,
+    "price_at_purchase": "17621.00",
+    "discount_at_purchase": "20.00",
+    "created_at": "2026-02-20T07:03:25.073Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 7,
+  "fields": {
+    "order": 4,
+    "product": 6,
+    "quantity": 5,
+    "price_at_purchase": "17621.00",
+    "discount_at_purchase": "20.00",
+    "created_at": "2026-02-20T07:03:25.077Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 8,
+  "fields": {
+    "order": 4,
+    "product": 5,
+    "quantity": 4,
+    "price_at_purchase": "17985.00",
+    "discount_at_purchase": "18.00",
+    "created_at": "2026-02-20T07:03:25.077Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 9,
+  "fields": {
+    "order": 5,
+    "product": 5,
+    "quantity": 20,
+    "price_at_purchase": "17985.00",
+    "discount_at_purchase": "18.00",
+    "created_at": "2026-02-20T07:03:25.080Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 10,
+  "fields": {
+    "order": 5,
+    "product": 1,
+    "quantity": 20,
+    "price_at_purchase": "19775.00",
+    "discount_at_purchase": "30.00",
+    "created_at": "2026-02-20T07:03:25.081Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 11,
+  "fields": {
+    "order": 6,
+    "product": 1,
+    "quantity": 2,
+    "price_at_purchase": "19775.00",
+    "discount_at_purchase": "30.00",
+    "created_at": "2026-02-20T07:03:25.084Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 12,
+  "fields": {
+    "order": 6,
+    "product": 2,
+    "quantity": 2,
+    "price_at_purchase": "19791.00",
+    "discount_at_purchase": "30.00",
+    "created_at": "2026-02-20T07:03:25.085Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 13,
+  "fields": {
+    "order": 7,
+    "product": 3,
+    "quantity": 1,
+    "price_at_purchase": "9919.00",
+    "discount_at_purchase": "5.00",
+    "created_at": "2026-02-20T07:03:25.088Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 14,
+  "fields": {
+    "order": 7,
+    "product": 10,
+    "quantity": 1,
+    "price_at_purchase": "6417.00",
+    "discount_at_purchase": "8.00",
+    "created_at": "2026-02-20T07:03:25.089Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 15,
+  "fields": {
+    "order": 8,
+    "product": 10,
+    "quantity": 5,
+    "price_at_purchase": "6417.00",
+    "discount_at_purchase": "8.00",
+    "created_at": "2026-02-20T07:03:25.092Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 16,
+  "fields": {
+    "order": 8,
+    "product": 8,
+    "quantity": 1,
+    "price_at_purchase": "15212.00",
+    "discount_at_purchase": "5.00",
+    "created_at": "2026-02-20T07:03:25.093Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 17,
+  "fields": {
+    "order": 9,
+    "product": 8,
+    "quantity": 5,
+    "price_at_purchase": "15212.00",
+    "discount_at_purchase": "5.00",
+    "created_at": "2026-02-20T07:03:25.096Z"
+  }
+},
+{
+  "model": "shop.orderitem",
+  "pk": 18,
+  "fields": {
+    "order": 9,
+    "product": 9,
+    "quantity": 5,
+    "price_at_purchase": "15126.00",
+    "discount_at_purchase": "25.00",
+    "created_at": "2026-02-20T07:03:25.097Z"
+  }
+},
+{
+  "model": "shop.cart",
+  "pk": 1,
+  "fields": {
+    "user": 12,
+    "created_at": "2026-02-20T07:30:02.809Z",
+    "updated_at": "2026-02-20T07:30:02.809Z"
+  }
+},
+{
+  "model": "shop.cart",
+  "pk": 2,
+  "fields": {
+    "user": 2,
+    "created_at": "2026-02-20T07:31:40.090Z",
+    "updated_at": "2026-02-20T07:31:40.090Z"
+  }
+},
+{
+  "model": "shop.cart",
+  "pk": 3,
+  "fields": {
+    "user": 5,
+    "created_at": "2026-02-20T07:50:22.772Z",
+    "updated_at": "2026-02-20T07:50:22.772Z"
+  }
+},
+{
+  "model": "shop.cartitem",
+  "pk": 5,
+  "fields": {
+    "cart": 1,
+    "product": 9,
+    "quantity": 1
+  }
+}
+]

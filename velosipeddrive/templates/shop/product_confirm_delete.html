@@ -1,0 +1,38 @@
+{% extends 'shop/base.html' %}
+
+{% block title %}Удалить товар{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-6 mx-auto">
+            {% if has_orders %}
+            <div class="alert alert-danger">
+                <h5>⚠️ Невозможно удалить товар</h5>
+                <p class="mb-0">Товар "<strong>{{ product.name }}</strong>" присутствует в активных заказах. Удаление невозможно.</p>
+            </div>
+            <div class="text-center">
+                <a href="{% url 'products' %}" class="btn btn-secondary">← Назад</a>
+            </div>
+            {% else %}
+            <div class="card border-danger">
+                <div class="card-header bg-danger text-white">
+                    <h5 class="mb-0">Подтвердите удаление товара</h5>
+                </div>
+                <div class="card-body">
+                    <p class="mb-3">Вы уверены, что хотите удалить товар <strong>"{{ product.name }}"</strong>?</p>
+                    <p class="text-muted">Это действие невозможно отменить.</p>
+                </div>
+                <div class="card-footer">
+                    <form method="post" class="d-inline">
+                        {% csrf_token %}
+                        <button type="submit" class="btn btn-danger">Да, удалить</button>
+                    </form>
+                    <a href="{% url 'products' %}" class="btn btn-secondary">← Назад</a>
+                </div>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</div>
+{% endblock %}

@@ -1,0 +1,75 @@
+{% extends 'shop/base.html' %}
+
+{% block title %}Редактировать заказ{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row">
+        <div class="col-md-6 mx-auto">
+            <h2>Редактировать заказ #{{ order.id }}</h2>
+            <form method="post">
+                {% csrf_token %}
+                
+                <div class="mb-3">
+                    <label class="form-label">Номер заказа</label>
+                    <input type="text" class="form-control" value="#{{ order.id }}" disabled>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Покупатель</label>
+                    <input type="text" class="form-control" value="{{ order.user.first_name }} {{ order.user.last_name }} ({{ order.user.email }})" disabled>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Сумма</label>
+                    <input type="text" class="form-control" value="{{ order.get_total }} руб." disabled>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Дата создания</label>
+                    <input type="text" class="form-control" value="{{ order.created_at }}" disabled>
+                </div>
+                
+                <div class="mb-3">
+                    <label for="id_status" class="form-label">Статус заказа</label>
+                    <select class="form-control" id="id_status" name="status" required>
+                        <option value="">-- Выберите статус --</option>
+                        {% for status in statuses %}
+                            <option value="{{ status.id }}" {% if order.status_id == status.id %}selected{% endif %}>{{ status.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                
+                <div class="mb-3">
+                    <label class="form-label">Товары в заказе</label>
+                    <table class="table table-sm">
+                        <thead>
+                            <tr>
+                                <th>Товар</th>
+                                <th>Цена</th>
+                                <th>Кол-во</th>
+                                <th>Сумма</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            {% for item in order.orderitem_set.all %}
+                            <tr>
+                                <td>{{ item.product.name }}</td>
+                                <td>{{ item.product.price }} руб.</td>
+                                <td>{{ item.quantity }}</td>
+                                <td>{{ item.get_total }} руб.</td>
+                            </tr>
+                            {% endfor %}
+                        </tbody>
+                    </table>
+                </div>
+                
+                <div class="d-flex gap-2">
+                    <button type="submit" class="btn btn-primary">Сохранить</button>
+                    <a href="{% url 'orders' %}" class="btn btn-secondary">← Назад</a>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+{% endblock %}

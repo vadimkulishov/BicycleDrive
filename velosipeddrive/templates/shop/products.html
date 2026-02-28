@@ -1,0 +1,169 @@
+{% extends "shop/base.html" %}
+
+{% block title %}Товары{% endblock %}
+
+{% block content %}
+<h2 class="mb-4">Товары</h2>
+
+{% if user.is_authenticated and user_role == 'admin' %}
+<div class="mb-3">
+    <a href="{% url 'product_add' %}" class="btn btn-success">+ Добавить товар</a>
+</div>
+{% endif %}
+
+{% if can_filter %}
+<div class="card mb-4">
+    <div class="card-body">
+        <form method="get" id="filterForm">
+            <div class="row g-3">
+                <!-- Поиск -->
+                <div class="col-md-4">
+                    <label class="form-label">Поиск</label>
+                    <input type="text" name="q" class="form-control" placeholder="По названию, описанию..." value="{{ query }}" onkeyup="submitForm()">
+                </div>
+                
+                <!-- Категория -->
+                <div class="col-md-4">
+                    <label class="form-label">Категория</label>
+                    <select name="category" class="form-select" onchange="submitForm()">
+                        <option value="">-- Все категории --</option>
+                        {% for cat in categories %}
+                            <option value="{{ cat.id }}" {% if category_id|stringformat:"s" == cat.id|stringformat:"s" %}selected{% endif %}>{{ cat.name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>
+                
+                <!-- Фильтр по скидкам -->
+                <div class="col-md-4">
+                    <label class="form-label">Скидка</label>
+                    <select name="discount_range" class="form-select" onchange="submitForm()">
+                        <option value="all" {% if discount_filter == 'all' %}selected{% endif %}>Все диапазоны</option>
+                        <option value="0-11" {% if discount_filter == '0-11' %}selected{% endif %}>0-11.99%</option>
+                        <option value="12-18" {% if discount_filter == '12-18' %}selected{% endif %}>12-18.99%</option>
+                        <option value="19+" {% if discount_filter == '19+' %}selected{% endif %}>19% и более</option>
+                    </select>
+                </div>
+            </div>
+            
+            <div class="row g-3 mt-2">
+                <!-- Сортировка -->
+                <div class="col-md-12">
+                    <label class="form-label">Сортировка</label>
+                    <select name="sort" class="form-select" onchange="submitForm()">
+                        <option value="name" {% if sort_by == 'name' %}selected{% endif %}>По названию (А-Я)</option>
+                        <option value="quantity_asc" {% if sort_by == 'quantity_asc' %}selected{% endif %}>По кол-ву (возрастание)</option>
+                        <option value="quantity_desc" {% if sort_by == 'quantity_desc' %}selected{% endif %}>По кол-ву (убывание)</option>
+                        <option value="price_asc" {% if sort_by == 'price_asc' %}selected{% endif %}>По цене (возрастание)</option>
+                        <option value="price_desc" {% if sort_by == 'price_desc' %}selected{% endif %}>По цене (убывание)</option>
+                        <option value="discount_asc" {% if sort_by == 'discount_asc' %}selected{% endif %}>По скидке (возрастание)</option>
+                        <option value="discount_desc" {% if sort_by == 'discount_desc' %}selected{% endif %}>По скидке (убывание)</option>
+                    </select>
+                </div>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script>
+function submitForm() {
+    document.getElementById('filterForm').submit();
+}
+</script>
+{% endif %}
+
+{% if products %}
+<div class="container">
+    {% for product in products %}
+    <div class="card mb-3" style="{% if product.discount_percent > 15 %}background-color: rgba(72, 61, 139, 0.05);{% endif %}{% if product.quantity_in_stock == 0 %}background-color: rgba(128, 128, 128, 0.1);{% endif %}">
+        <div class="row g-0">
+            <!-- Левая часть: Фото -->
+            <div class="col-md-2">
+                {% if product.image %}
+                    <img src="{{ product.image.url }}" class="img-fluid rounded-start" alt="{{ product.name }}" style="height: 150px; width: 100%; object-fit: cover;" onerror="this.src='/media/icons/picture.png'">
+                {% else %}
+                    <img src="/media/icons/picture.png" class="img-fluid rounded-start" alt="Нет фото" style="height: 150px; width: 100%; object-fit: cover;">
+                {% endif %}
+            </div>
+            
+            <!-- Центральная часть: Основная информация -->
+            <div class="col-md-6">
+                <div class="card-body">
+                    <p class="text-muted small mb-1">{{ product.category.name }}</p>
+                    <h5 class="card-title mb-2">{{ product.name }}</h5>
+                    
+                    {% if product.description %}
+                        <p class="card-text small mb-2">{{ product.description }}</p>
+                    {% endif %}
+                    
+                    <p class="small mb-1"><strong>Производитель:</strong> {{ product.producer.name }}</p>
+                    
+                    <div class="mb-2">
+                        {% if product.discount_percent > 0 %}
+                            <p class="mb-1">
+                                <strong>Цена:</strong>
+                                <s class="text-muted">{{ product.price|floatformat:2 }}₽</s>
+                                <span class="text-danger ms-2"><strong>{{ product.final_price|floatformat:2 }}₽</strong></span>
+                            </p>
+                        {% else %}
+                            <p class="mb-1"><strong>Цена:</strong> <span class="text-primary"><strong>{{ product.price|floatformat:2 }}₽</strong></span></p>
+                        {% endif %}
+                    </div>
+                    
+                    <p class="small mb-3"><strong>На складе:</strong> 
+                        {% if product.quantity_in_stock > 0 %}
+                            <span class="text-success">{{ product.quantity_in_stock }} шт.</span>
+                        {% else %}
+                            <span class="text-danger">Нет в наличии</span>
+                        {% endif %}
+                    </p>
+                    
+                    <div>
+                        {% if product.quantity_in_stock > 0 %}
+                            {% if user.is_authenticated %}
+                                <form method="post" action="{% url 'add_to_cart' product.id %}" class="d-inline">
+                                    {% csrf_token %}
+                                    <input type="hidden" name="quantity" value="1">
+                                    <button type="submit" class="btn btn-primary btn-sm">В корзину 🛒</button>
+                                </form>
+                            {% else %}
+                                <button class="btn btn-secondary btn-sm" disabled>Вход для покупки</button>
+                            {% endif %}
+                        {% else %}
+                            <button class="btn btn-secondary btn-sm" disabled>Нет в наличии</button>
+                        {% endif %}
+                        
+                        {% if user.is_authenticated and user_role == 'admin' %}
+                            <a href="{% url 'product_edit' product.id %}" class="btn btn-warning btn-sm">✏️</a>
+                            <a href="{% url 'product_delete' product.id %}" class="btn btn-danger btn-sm">🗑️</a>
+                        {% endif %}
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Правая часть: Дополнительная информация -->
+            <div class="col-md-4">
+                <div class="card-body text-center">
+                    {% if product.discount_percent > 0 %}
+                        <div class="discount mb-3" style="font-size: 24px; padding: 15px; margin: auto; {% if product.discount_percent > 15 %}background-color: #483D8B; color: white;{% endif %}">
+                            -{{ product.discount_percent|floatformat:2 }}%
+                        </div>
+                        <p class="small text-muted">Скидка от нормальной цены</p>
+                    {% else %}
+                        <p class="text-muted small" style="margin-top: 50px;">Скидок нет</p>
+                    {% endif %}
+                    
+                    {% if product.supplier %}
+                        <hr>
+                        <p class="small"><strong>Поставщик:</strong></p>
+                        <p class="small">{{ product.supplier.name }}</p>
+                    {% endif %}
+                </div>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% else %}
+<div class="alert alert-info">Товаров не найдено</div>
+{% endif %}
+{% endblock %}
